@@ -1,0 +1,10 @@
+.metadata/
+bin/
+.settings/
+*.class
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+Desktop.ini
